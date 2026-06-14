@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>幼兒學習遊戲選單 - 81410322 李筱蕙</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'Comic Sans MS','微軟正黑體',sans-serif;
+  background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);
+  min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px
+}
+.container{
+  max-width:550px;width:100%;background:#fff;
+  border-radius:60px;box-shadow:0 20px 60px rgba(0,0,0,.3);
+  padding:40px 30px;text-align:center
+}
+h1{font-size:30px;color:#6c5ce7;margin-bottom:4px}
+.creator{font-size:15px;color:#aaa;margin-bottom:30px;letter-spacing:1px}
+.cards{display:flex;flex-direction:column;gap:16px}
+.card{
+  display:flex;align-items:center;gap:18px;
+  padding:20px 24px;border-radius:24px;
+  text-decoration:none;color:#fff;font-size:20px;font-weight:bold;
+  transition:.2s;box-shadow:0 6px 20px rgba(0,0,0,.12)
+}
+.card:hover{transform:scale(1.03);box-shadow:0 8px 28px rgba(0,0,0,.2)}
+.card:active{transform:scale(.97)}
+.card .icon{font-size:40px}
+.card .info{text-align:left}
+.card .info small{font-size:14px;font-weight:normal;opacity:.85;display:block;margin-top:2px}
+.card:nth-child(1){background:linear-gradient(135deg,#fd79a8,#e84393)}
+.card:nth-child(2){background:linear-gradient(135deg,#00b894,#00cec9)}
+.card:nth-child(3){background:linear-gradient(135deg,#fdcb6e,#e17055)}
+.desc{margin-top:28px;color:#bbb;font-size:14px;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>🎮 幼兒學習遊戲</h1>
+  <div class="creator">製作人：81410322 李筱蕙</div>
+  <div class="cards">
+    <a class="card" href="color.html">
+      <span class="icon">🎨</span>
+      <span class="info">顏色配對<small>看色塊，選顏色名稱</small></span>
+    </a>
+    <a class="card" href="animal.html">
+      <span class="icon">🐶</span>
+      <span class="info">動物配對<small>看動物，選正確名稱</small></span>
+    </a>
+    <a class="card" href="number.html">
+      <span class="icon">🔢</span>
+      <span class="info">數字數數<small>數圖案，選正確數量</small></span>
+    </a>
+  </div>
+  <div class="desc">
+    ✨ 每個遊戲都有歡呼音效與五彩慶祝特效<br>
+    🎯 答對自動進入下一題，連續玩不中斷
+  </div>
+</div>
+</body>
+</html>
